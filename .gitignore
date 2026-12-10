@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+windows/build/
+*.o
+*.exe
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Python
+__pycache__/
+*.pyc
+
+# Release keystores & signing secrets (NEVER commit!)
+*.jks
+*.keystore
+keystore.properties
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

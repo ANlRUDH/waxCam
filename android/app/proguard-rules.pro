@@ -1,0 +1,2 @@
+-keep class com.waxcam.app.NativeBridge { *; }
+-keep class com.waxcam.app.NativeBridge$* { *; }
