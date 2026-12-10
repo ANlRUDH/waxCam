@@ -1,29 +1,28 @@
-# Build artifacts
+# Intermediate build artifacts
 build/
 windows/build/
+windows/WaxCam.exe
 *.o
-*.exe
 
-# Android / Gradle
+# Android / Gradle intermediates
 android/.gradle/
 android/.kotlin/
 android/build/
 android/app/build/
 android/app/.cxx/
 android/local.properties
-*.apk
-*.aab
 *.ap_
 *.dex
+*.aab
+
+# Signing secrets (keep private!)
+*.jks
+*.keystore
+keystore.properties
 
 # Python
 __pycache__/
 *.pyc
-
-# Release keystores & signing secrets (NEVER commit!)
-*.jks
-*.keystore
-keystore.properties
 
 # OS / IDE
 .DS_Store
