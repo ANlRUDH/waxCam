@@ -33,11 +33,3 @@ Outputs:
 * Debug APK: `android/app/build/outputs/apk/debug/app-debug.apk`
 * Release APK: `android/app/build/outputs/apk/release/app-release.apk`
 * Play Store Bundle: `android/app/build/outputs/bundle/release/app-release.aab`
-
-## Publishing to Google Play Store (First-Time Checklist)
-
-1. **Back up your upload keystore (`android/waxcam-upload.jks`)** and passwords (`android/keystore.properties`) in a safe place (never commit them to GitHub!).
-2. Create an app in [Google Play Console](https://play.google.com/console) named **WaxCam** (`com.waxcam.app`).
-3. Host [PRIVACY_POLICY.md](PRIVACY_POLICY.md) on GitHub Pages (or raw GitHub URL) and paste the link into **App content → Privacy policy**.
-4. In **App content → Data safety**, declare that the app does **not** collect or share any user data.
-5. Upload `android/app/build/outputs/bundle/release/app-release.aab` under **Testing / Production**, add screenshots + the 512×512 icon, and submit for review.
